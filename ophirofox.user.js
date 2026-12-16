@@ -1,5 +1,5 @@
 // ==UserScript==
-// @version 2.6.11127.1818
+// @version 2.6.11215.1056
 // @author  Write
 // @name    OphirofoxScript
 // @grant   GM.getValue
@@ -417,7 +417,7 @@
         "AUTH_URL": "http://ressources.sciencespo-lyon.fr/login?url=http://nouveau.europresse.com/access/ip/default.aspx?un=LYONT_5"
     }, {
         "name": "Sciences Po Paris",
-        "AUTH_URL": "https://catalogue-bibliotheque.sciencespo.fr/view/action/uresolver.do?operation=resolveService&package_service_id=20109524480005808&institutionId=5808&customerId=5800&VE=true",
+        "AUTH_URL": "https://catalogue-bibliotheque.sciencespo.fr/view/action/uresolver.do?operation=resolveService&package_service_id=33958686590005808&institutionId=5808&customerId=5800&VE=true",
         "PROXY_URL": "https://nouveau-europresse-com.scpo.idm.oclc.org/*"
     }, {
         "name": "Télécom Paris",
